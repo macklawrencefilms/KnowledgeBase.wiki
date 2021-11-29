@@ -120,6 +120,8 @@ shapes_noseSneer_R	noseSneerRight
 
 https://developer.apple.com/documentation/arkit/arfaceanchor/blendshapelocation
 
+Go to Character Blueprint / ANim Graph / Select Live Link and choose retarget blueprint
+
 
 
 
