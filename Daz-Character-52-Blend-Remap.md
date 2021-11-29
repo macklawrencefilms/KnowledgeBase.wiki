@@ -13,6 +13,9 @@ https://docs.google.com/spreadsheets/d/1b_svx3oKw_j_HL7Yd3wx9TA9hC1dxxjzmVzMJc8u
 Unreal Gen8 Remap File
 https://www.dropbox.com/s/g3945wuxdo4w2mk/DazGen8FaceRemap.uasset?dl=0
 
+Unreal Gen8.1 Remap File
+https://www.dropbox.com/s/rea7qi5h41502ps/81Gen_remap.uasset?dl=0
+
 
 https://developer.apple.com/documentation/arkit/arfaceanchor/blendshapelocation
 
