@@ -15,7 +15,11 @@
 
 * import hair.abc
 * rotation x 90 scale y -1 for proper rotation
-* Green "Valid" Should appear indicating done correctly
+* Green "Valid" Should appear indicating done correctly\
+
+
+* create binding asset
+* attach with groom via blueprint or component
 
 
 
